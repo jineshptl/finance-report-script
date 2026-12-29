@@ -1,5 +1,9 @@
 # Finance Report Script
 
+[![Security](https://github.com/jineshptl/finance-report-script/actions/workflows/security.yml/badge.svg?branch=main)](https://github.com/jineshptl/finance-report-script/actions/workflows/security.yml)
+
+Checked by [security-platform](https://github.com/jineshptl/security-platform).
+
 Reads a CSV and prints totals. Uses fake data.
 
 ```bash

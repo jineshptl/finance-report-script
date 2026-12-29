@@ -12,3 +12,15 @@ source .venv/bin/activate
 python -m pip install -r requirements.txt
 python report.py
 ```
+
+## How it works
+
+    transactions.csv -> report.py -> totals
+    pull request -> scan -> merge
+
+## Files
+
+- `report.py`: adds up the amounts
+- `transactions.csv`: fake data
+- `requirements.txt`: packages with exact versions, the scan reads this
+- `.github/workflows/security.yml`: runs the security scan
